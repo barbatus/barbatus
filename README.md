@@ -1,6 +1,6 @@
 ### Hi, I'm Alex 👋
 
-Senior AI and full-stack engineer in Warsaw. I build LLM agents, RAG pipelines and the scraping and data infrastructure behind them, in Python and TypeScript. Before AI: YouTube and Google Fiber at Google, Messages at Upwork.
+Expert AI and full-stack engineer in Warsaw. I build LLM agents, RAG pipelines and the scraping and data infrastructure behind them, in Python and TypeScript.
 
 <p>
   <a href="https://www.linkedin.com/in/alexborodach">LinkedIn</a> ·
@@ -25,12 +25,6 @@ Market insights pipeline: scrapes financial news, extracts insights with LLM age
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-**[Lumetica](https://av01.lumetica.io)** <sub>at SF AI Labs</sub><br/>
-Founding engineer. Turns GxP batch records and lab documents into structured, traceable data: document-to-data pipeline with Gemini, RAG chat over the corpus.
-
-</td>
 <td width="50%" valign="top">
 
 **[TypeScript for Meteor](https://github.com/barbatus/typescript)** <sub>99★</sub><br/>
