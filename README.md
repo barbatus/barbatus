@@ -20,7 +20,7 @@ Web scraping and LLM extraction API. Camoufox browsers with per-context fingerpr
 <td width="50%" valign="top">
 
 **Zysk** <sub>(private)</sub><br/>
-Market insights pipeline: scrapes financial news, extracts insights with LLM agents, and predicts stock sentiment for different periods, with accuracy tracked against real closes.
+AI market analyst: reads the financial news, distills it into insights with LLM agents, and forecasts sentiment for stocks and the market across time horizons, scored against how prices actually moved.
 
 </td>
 </tr>
