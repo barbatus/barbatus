@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="233" viewBox="0 0 624 233" role="img" aria-labelledby="t">
+  <title id="t">GitHub stats: Stars 275, Commits 2,134, Pull requests 516, Issues 187, Repositories 6, Rank A</title>
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .panel { fill: #f6f8fa; } .line { fill: none; stroke: #d0d7de; }
+    .label { fill: #0969da; font-size: 17px; font-weight: 600; }
+    .value { fill: #1f2328; font-size: 33px; font-weight: 700; }
+    .detail { fill: #59636e; font-size: 15px; }
+    @media (prefers-color-scheme: dark) {
+      .panel { fill: #161b22; } .line { stroke: #30363d; }
+      .label { fill: #58a6ff; } .value { fill: #f0f6fc; } .detail { fill: #9198a1; }
+    }
+  </style>
+  <rect class="panel" x=".5" y=".5" width="623" height="232" rx="14"/>
+  <path class="line" d="M208 1v231M416 1v231M1 116.5h622"/>
+  <rect class="line" x=".5" y=".5" width="623" height="232" rx="14"/>
+  <g transform="translate(0 10)">
+    <g transform="translate(24 25)"><text class="label">Stars</text><text class="value" y="40">275</text><text class="detail" y="66">Own repos</text></g>
+    <g transform="translate(232 25)"><text class="label">Commits</text><text class="value" y="40">2,134</text><text class="detail" y="66">Last 12 months</text></g>
+    <g transform="translate(440 25)"><text class="label">Pull requests</text><text class="value" y="40">516</text><text class="detail" y="66">All time</text></g>
+    <g transform="translate(24 141)"><text class="label">Issues</text><text class="value" y="40">187</text><text class="detail" y="66">All time</text></g>
+    <g transform="translate(232 141)"><text class="label">Repositories</text><text class="value" y="40">6</text><text class="detail" y="66">Contributed to</text></g>
+    <g transform="translate(440 141)"><text class="label">Rank</text><text class="value" y="40">A</text><text class="detail" y="66">Top 15%</text></g>
+  </g>
+</svg>
